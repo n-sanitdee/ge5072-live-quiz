@@ -1,0 +1,837 @@
+{
+  "title": "Wk15 · External Reading: All 53 Words + Expressions",
+  "questions": [
+    {
+      "q": "\"predictions\" (¶1) means …",
+      "answers": [
+        "ประสิทธิภาพ",
+        "การแข่งขัน",
+        "การคาดการณ์",
+        "งบประมาณ"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"I have pinpointed five trends.\" (¶2) pinpointed = …",
+      "answers": [
+        "identified exactly",
+        "forgotten about later",
+        "paid for",
+        "made up quickly"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "การแข่งขัน = ?",
+      "answers": [
+        "consistency",
+        "prediction",
+        "competition",
+        "performance"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"None of this is an exact science.\" (¶2) The writer means …",
+      "answers": [
+        "These are careful guesses, not facts.",
+        "The trends are all 100% certain to happen.",
+        "He never studied science.",
+        "Science cannot explain marketing."
+      ],
+      "correct": [
+        1
+      ],
+      "time": 25
+    },
+    {
+      "q": "These trends help your brand stay a step ___ the competition. (¶2)",
+      "answers": [
+        "behind of",
+        "away with",
+        "over to",
+        "ahead of"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"authentic stories\" (Trend 1) — authentic means …",
+      "answers": [
+        "แท้จริง / ของแท้",
+        "ที่คาดเดาไม่ได้",
+        "ที่กระจัดกระจาย / ที่แตกแยกย่อย",
+        "ขนาดกลาง"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "ระบบอัตโนมัติ = ?",
+      "answers": [
+        "media strategy",
+        "organic search",
+        "engagement",
+        "automation"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "People can still spot the difference ___ real ___ fake content. (¶3)",
+      "answers": [
+        "among … with",
+        "from … to",
+        "between … and",
+        "in between … or"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "Customers trust brands that show ___ care, not just sales talk.",
+      "answers": [
+        "mid-sized",
+        "genuine",
+        "fragmented",
+        "unpredictable"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "To \"mass-produce\" content (¶4) is to …",
+      "answers": [
+        "pay other people to share it for you",
+        "make only one careful piece, slowly, by hand",
+        "make a lot of it, fast and all the same",
+        "delete all of your old posts quickly"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 25
+    },
+    {
+      "q": "Content that \"acts like a digital billboard\" (¶4) …",
+      "answers": [
+        "is printed on paper and put on a wall",
+        "answers the questions people really ask",
+        "shows ads but makes no real connection",
+        "tells real stories about real customers"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 25
+    },
+    {
+      "q": "\"burnout\" (¶4) means …",
+      "answers": [
+        "การมีส่วนร่วม (ของลูกค้าหรือผู้ติดตาม)",
+        "จุดยึดเหนี่ยว / จุดศูนย์กลาง",
+        "ความภักดีต่อแบรนด์",
+        "ภาวะหมดไฟ / ความเหนื่อยล้า"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "Our post got high ___: 2,000 likes and 500 comments.",
+      "answers": [
+        "automation",
+        "burnout",
+        "engagement",
+        "competition"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"…engagement will decline\" (¶4). Here decline means …",
+      "answers": [
+        "say no to",
+        "start again",
+        "stay the same",
+        "go down"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"ultimately\" (¶4) means …",
+      "answers": [
+        "อย่างมีกลยุทธ์",
+        "ท้ายที่สุด",
+        "ทันที",
+        "ไม่อีกต่อไป"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"…sales will suffer.\" (¶4) Here suffer means …",
+      "answers": [
+        "get worse",
+        "feel pain",
+        "stop completely",
+        "grow fast"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"Use AI in the background\" (¶4) means …",
+      "answers": [
+        "let AI write and post every single message for you",
+        "let it help behind the scenes, not be the face",
+        "stop using AI tools completely from now on",
+        "put AI pictures in the background of ads"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 25
+    },
+    {
+      "q": "\"community-driven marketing\" (Trend 2) — community-driven means …",
+      "answers": [
+        "ที่ถูกจัดระบบ / ที่มีโครงสร้างชัดเจน",
+        "ที่ขับเคลื่อนด้วยชุมชน",
+        "ที่มีผลกระทบสูง / ที่ทรงพลัง",
+        "ขนาดกลาง"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "การรักษาลูกค้าให้อยู่กับแบรนด์ต่อไป = ?",
+      "answers": [
+        "customer retention",
+        "return on investment",
+        "media strategy",
+        "shared experience"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"…the largest volume of people\" (¶5). Here volume means …",
+      "answers": [
+        "number, amount",
+        "a book in a series",
+        "how loud a sound is",
+        "the space inside a box"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "A \"niche\" (¶5) is …",
+      "answers": [
+        "a famous influencer with many followers",
+        "a small, special group of customers",
+        "the biggest market you can possibly reach",
+        "a short online advert on social media"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "Brands that invest ___ making their channels a space for audiences … (¶5)",
+      "answers": [
+        "at",
+        "for",
+        "on",
+        "in"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "… a space for audiences to interact ___ one another (¶5)",
+      "answers": [
+        "to",
+        "about",
+        "at",
+        "with"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "She only ever buys one brand of shampoo. That is ___.",
+      "answers": [
+        "brand loyalty",
+        "burnout",
+        "automation",
+        "organic search"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"Consider fostering a community\" (¶6) — consider means …",
+      "answers": [
+        "ลงทุน",
+        "ครอบงำ",
+        "พิจารณา",
+        "จัดสรร"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "ส่งเสริม / สนับสนุนให้เกิดขึ้น = ?",
+      "answers": [
+        "foster",
+        "decline",
+        "surround",
+        "dominate"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "Consumers \"buy into the values\" (¶6). They …",
+      "answers": [
+        "believe in and support the values",
+        "do not trust the values at all",
+        "sell the values to other people",
+        "pay a lot of money for the values"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "Tall trees ___ the hotel, so it is very quiet.",
+      "answers": [
+        "invest",
+        "surround",
+        "interact",
+        "decline"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "Writing for humans \"will dominate organic search\" (Trend 3). Dominate = …",
+      "answers": [
+        "be hidden in",
+        "slowly fade out of the search results",
+        "be the strongest, lead",
+        "be removed from"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"Organic search\" results are the ones …",
+      "answers": [
+        "that brands pay Google money to show",
+        "about healthy, natural food products",
+        "people find for free, not paid ads",
+        "shown in adverts on traditional TV"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "I ___ use Facebook. I only use TikTok now.",
+      "answers": [
+        "strategically",
+        "ultimately",
+        "still",
+        "no longer"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"tricking the computer system\" (¶7) — tricking means …",
+      "answers": [
+        "การคาดการณ์",
+        "การหลอกลวง / การเล่นตุกติก",
+        "การจัดสรร (เช่น งบประมาณ)",
+        "ระบุได้อย่างชัดเจน / ชี้ชัด"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "In ¶7, \"gaming the algorithm\" means …",
+      "answers": [
+        "building a brand-new search app",
+        "cheating the system to rank higher",
+        "paying Google to show your ads first",
+        "playing video games on a phone"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "An \"algorithm\" (¶7) is …",
+      "answers": [
+        "a type of advert shown on TV and radio",
+        "a group of loyal fans who share posts",
+        "rules a computer follows to decide things",
+        "the money a team can spend on its marketing"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"strategically structured\" (¶7) — strategically means …",
+      "answers": [
+        "อย่างแท้จริง",
+        "ท้ายที่สุด",
+        "ไม่อีกต่อไป",
+        "อย่างมีกลยุทธ์"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "The report is well ___: an introduction, three parts and a summary.",
+      "answers": [
+        "stuffed",
+        "structured",
+        "fragmented",
+        "stuck"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"organic search performance\" (¶8) — performance means …",
+      "answers": [
+        "ปริมาณ / จำนวน",
+        "ประสบการณ์ร่วมกัน",
+        "ประสิทธิภาพ / ผลการดำเนินงาน",
+        "การรักษาลูกค้าให้อยู่กับแบรนด์ต่อไป"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"…stuffing keywords onto a webpage\" (¶8). Stuffing = …",
+      "answers": [
+        "food inside a chicken",
+        "putting in too many",
+        "taking out",
+        "translating"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"Traditional TV is making a comeback.\" (Trend 4) TV is …",
+      "answers": [
+        "moving to the internet",
+        "getting cheaper",
+        "going away for ever",
+        "becoming popular again"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "Are you getting tired ___ trying to reach your audience …? (¶9)",
+      "answers": [
+        "of",
+        "to",
+        "at",
+        "on"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"You are not alone.\" (¶9) The writer means …",
+      "answers": [
+        "Many people feel the same way.",
+        "Someone is standing next to you.",
+        "Nobody else uses apps.",
+        "You need a partner to do this."
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "Audiences are becoming \"fragmented\" (¶9). They are …",
+      "answers": [
+        "angry and tired of all the adverts",
+        "split up in many different places",
+        "easy to reach with one channel",
+        "all together in one big group"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"spread out\" (¶9) means …",
+      "answers": [
+        "ลดลง / แย่ลง",
+        "ติดอยู่",
+        "กระจายตัวออกไป",
+        "ส่งเสริม / สนับสนุนให้เกิดขึ้น"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "ความสม่ำเสมอ = ?",
+      "answers": [
+        "competition",
+        "engagement",
+        "performance",
+        "consistency"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "TV gives \"a large, shared experience\" (¶10): …",
+      "answers": [
+        "many people see the same thing at once",
+        "brands share the cost of one advert",
+        "families share one streaming password",
+        "each person watches something different"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"…the best anchor point for your media strategy\" (¶10). Anchor point = …",
+      "answers": [
+        "a TV news presenter",
+        "what holds a ship in place",
+        "the strong centre of the plan",
+        "the last, least important part"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 25
+    },
+    {
+      "q": "\"media strategy\" (¶10) means …",
+      "answers": [
+        "งบประมาณ",
+        "กลยุทธ์สื่อโฆษณา",
+        "ระบบอัตโนมัติ",
+        "ผลตอบแทนจากการลงทุน"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"Mid-sized influencers will slowly fade out.\" (Trend 5) They will …",
+      "answers": [
+        "move from social media to TV shows",
+        "change their names and start again",
+        "slowly matter less and then disappear",
+        "quickly become more famous than stars"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "ขนาดกลาง = ?",
+      "answers": [
+        "massive",
+        "mid-sized",
+        "high-impact",
+        "micro"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"return on investment (ROI)\" (¶11) means …",
+      "answers": [
+        "ผลตอบแทนจากการลงทุน",
+        "งบประมาณ",
+        "ประสิทธิภาพ / ผลการดำเนินงาน",
+        "การรักษาลูกค้าให้อยู่กับแบรนด์ต่อไป"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "The return on investment \"has been unpredictable\" (¶11). It …",
+      "answers": [
+        "stayed exactly the same every year",
+        "was always very high for every brand",
+        "was easy to plan and to measure",
+        "was hard to know in advance"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "Brands will focus ___ partnering ___ two types of people. (¶11)",
+      "answers": [
+        "in … to",
+        "at … for",
+        "to … by",
+        "on … with"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"micro-creators\" (¶11) are …",
+      "answers": [
+        "very small cameras for making videos",
+        "people who only make videos with AI",
+        "small creators whose fans are very loyal",
+        "stars with massive audiences around the world"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "ซื่อสัตย์ / ภักดี = ?",
+      "answers": [
+        "genuine",
+        "loyal",
+        "authentic",
+        "relevant"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"high-impact stars\" (¶11) — high-impact means …",
+      "answers": [
+        "ขนาดกลาง",
+        "ที่ถูกจัดระบบ / ที่มีโครงสร้างชัดเจน",
+        "ที่กระจัดกระจาย / ที่แตกแยกย่อย",
+        "ที่มีผลกระทบสูง / ที่ทรงพลัง"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "Mid-sized influencers \"are struggling to stay relevant\" (¶12). They …",
+      "answers": [
+        "are finding it hard",
+        "do not want to try",
+        "have already stopped",
+        "are finding it easy"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"stay relevant\" (¶12) means …",
+      "answers": [
+        "การรักษาสถานะให้อยู่ในกระแสความสนใจ",
+        "ติดอยู่ / ขยับไปไหนไม่ได้",
+        "การรักษาลูกค้าให้อยู่กับแบรนด์ต่อไป",
+        "มีอำนาจในการโน้มน้าว / สั่งการอิทธิพล"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"…too small to command influence …\" (¶12). Command influence = …",
+      "answers": [
+        "lose influence",
+        "buy influence with money",
+        "have influence over people",
+        "give orders to soldiers in an army"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 25
+    },
+    {
+      "q": "\"on a large scale\" (¶12) means …",
+      "answers": [
+        "in a big building",
+        "on a big weighing machine",
+        "at a high price",
+        "reaching very many people"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"When allocating your budget …\" (¶12) — allocating means …",
+      "answers": [
+        "การยัดเยียด",
+        "การจัดสรร",
+        "การหลอกลวง",
+        "การลงทุน"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "งบประมาณ = ?",
+      "answers": [
+        "budget",
+        "performance",
+        "volume",
+        "investment"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"…make sure you don't get ___ in this safe middle ground\" (¶12)",
+      "answers": [
+        "structured",
+        "stuck",
+        "spread",
+        "fragmented"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "The \"safe middle ground\" (¶12) is a choice that …",
+      "answers": [
+        "is the best and most exciting",
+        "is dangerous, risky and very expensive",
+        "costs nothing",
+        "feels safe but does not stand out"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "\"Our new ad moved the needle: sales went up 40%.\" Moved the needle = …",
+      "answers": [
+        "moved the shop to a new place",
+        "cost the company a lot",
+        "sewed the logo onto shirts",
+        "made a clear difference"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 25
+    }
+  ]
+}

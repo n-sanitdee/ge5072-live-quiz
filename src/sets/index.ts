@@ -11,9 +11,11 @@ import warmupCa50 from './warmup-ca50.json';
 import warmupAc21 from './warmup-ac21.json';
 import wk13SentenceCheck from './lesson-wk13-sentence-check.json';
 import wk14VerbOrNoun from './lesson-wk14-verb-or-noun.json';
+import wk15ExternalReading from './lesson-wk15-external-reading.json';
 
 const WARMUPS = 'Week 12 · Pop Quiz warm-ups (pick your section)';
 const LESSONS = 'Weeks 13–14 · Final Project lessons';
+const REVIEW = 'Week 15 · Final exam review';
 
 export const BUILT_IN_SETS: {id: string; group: string; set: QuestionSet}[] = [
   {id: 'warmup-bs11', group: WARMUPS, set: parseSetJson(JSON.stringify(warmupBs11))},
@@ -23,4 +25,5 @@ export const BUILT_IN_SETS: {id: string; group: string; set: QuestionSet}[] = [
   {id: 'warmup-1-2026', group: WARMUPS, set: parseSetJson(JSON.stringify(warmupCa48Ec30))},
   {id: 'wk13-sentence-check', group: LESSONS, set: parseSetJson(JSON.stringify(wk13SentenceCheck))},
   {id: 'wk14-verb-or-noun', group: LESSONS, set: parseSetJson(JSON.stringify(wk14VerbOrNoun))},
+  {id: 'wk15-external-reading', group: REVIEW, set: parseSetJson(JSON.stringify(wk15ExternalReading))},
 ];
