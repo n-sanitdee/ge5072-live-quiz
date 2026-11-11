@@ -1,0 +1,161 @@
+{
+  "title": "CA50 · Wk14 Describing Trends",
+  "questions": [
+    {
+      "q": "Cinema ticket sales dropped ___ in June.",
+      "answers": [
+        "slight",
+        "slighted",
+        "a slight",
+        "slightly"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "There was a ___ increase in app downloads.",
+      "answers": [
+        "steady",
+        "steadily",
+        "steadiness",
+        "steadied"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "Online traffic ___ every weekend.",
+      "answers": [
+        "grow",
+        "growing",
+        "grows",
+        "are grow"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "There was a dramatic ___ in mango exports.",
+      "answers": [
+        "fell",
+        "fall",
+        "fallen",
+        "falling"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "Subscribers ___ by 2,000 last month.",
+      "answers": [
+        "growed",
+        "grown",
+        "were grown",
+        "grew"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "Scooter rentals rose ___ 200 in March.",
+      "answers": [
+        "by",
+        "of",
+        "in",
+        "at"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "There was a fall ___ 5% in ticket prices.",
+      "answers": [
+        "in",
+        "on",
+        "of",
+        "at"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "There was a gradual rise ___ bicycle sales.",
+      "answers": [
+        "of",
+        "in",
+        "by",
+        "to"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "Which one is correct?",
+      "answers": [
+        "There was a moderate growth in subscribers.",
+        "There was a moderately growth in subscribers.",
+        "There was moderate growth in subscribers.",
+        "There was moderately growth in subscribers."
+      ],
+      "correct": [
+        3
+      ],
+      "time": 25
+    },
+    {
+      "q": "Which one is a TREND sentence?",
+      "answers": [
+        "Cinema visits declined gradually in 2025.",
+        "Our cinema has six screens.",
+        "We will show more Thai films.",
+        "Students like our popcorn."
+      ],
+      "correct": [
+        1
+      ],
+      "time": 30
+    },
+    {
+      "q": "Prices ___ steady at 120 baht throughout 2025.",
+      "answers": [
+        "remained",
+        "remain",
+        "were remained",
+        "remaining"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "Bookstore prices ___ by 10% in May.",
+      "answers": [
+        "raised",
+        "rised",
+        "were risen",
+        "rose"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    }
+  ]
+}

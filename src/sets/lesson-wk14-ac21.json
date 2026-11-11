@@ -1,0 +1,161 @@
+{
+  "title": "AC21 · Wk14 Describing Trends",
+  "questions": [
+    {
+      "q": "Phone sales increased ___ in the third quarter.",
+      "answers": [
+        "significant",
+        "significance",
+        "significantly",
+        "a significant"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "There was a ___ rise in canteen prices.",
+      "answers": [
+        "moderately",
+        "moderation",
+        "moderated",
+        "moderate"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "Our tour company saw ___ in 2025.",
+      "answers": [
+        "a slight growth",
+        "a slightly growth",
+        "slightly grow",
+        "slight growth"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "There was a steady ___ in app users.",
+      "answers": [
+        "climb",
+        "climbed",
+        "climbing",
+        "climbs"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "Income from tours ___ every rainy season.",
+      "answers": [
+        "decrease",
+        "decreasing",
+        "decreases",
+        "are decrease"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "Durian prices fell ___ 90 baht a kilo in July.",
+      "answers": [
+        "of",
+        "to",
+        "in",
+        "on"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "There was a decrease ___ 20 flights a week.",
+      "answers": [
+        "in",
+        "of",
+        "on",
+        "at"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "There was a dramatic drop ___ rice exports.",
+      "answers": [
+        "in",
+        "of",
+        "by",
+        "on"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "Which one is correct?",
+      "answers": [
+        "Phone repairs dropped slight in August.",
+        "There was a slightly drop in August.",
+        "Phone repairs were dropped slightly in August.",
+        "Phone repairs dropped slightly in August."
+      ],
+      "correct": [
+        4
+      ],
+      "time": 25
+    },
+    {
+      "q": "Which one is a TREND sentence?",
+      "answers": [
+        "We aim to increase bookings.",
+        "Flight bookings grew steadily in 2025.",
+        "Our airline has 20 planes.",
+        "Passengers enjoy our snacks."
+      ],
+      "correct": [
+        2
+      ],
+      "time": 30
+    },
+    {
+      "q": "Bus fares ___ by 5% in 2025.",
+      "answers": [
+        "were decreased",
+        "decreased",
+        "decrease",
+        "decreasing"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "Airline passengers ___ sharply in 2020.",
+      "answers": [
+        "falled",
+        "fallen",
+        "fell",
+        "were fallen"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    }
+  ]
+}

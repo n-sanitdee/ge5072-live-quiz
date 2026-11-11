@@ -1,0 +1,161 @@
+{
+  "title": "TS66 · Wk14 Describing Trends",
+  "questions": [
+    {
+      "q": "Hotel bookings fell ___ after the rainy season began.",
+      "answers": [
+        "dramatically",
+        "dramatic",
+        "drama",
+        "a dramatic"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "There was a ___ decline in bus passengers.",
+      "answers": [
+        "gradually",
+        "gradual",
+        "graduation",
+        "gradualness"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "The gym saw steady ___ in new members.",
+      "answers": [
+        "grow",
+        "growth",
+        "grew",
+        "grown"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    },
+    {
+      "q": "There was a sharp ___ in ticket sales.",
+      "answers": [
+        "dropped",
+        "dropping",
+        "drop",
+        "droped"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "Demand for iced coffee ___ every April.",
+      "answers": [
+        "increases",
+        "increase",
+        "increasing",
+        "are increase"
+      ],
+      "correct": [
+        1
+      ],
+      "time": 20
+    },
+    {
+      "q": "Gym members climbed ___ 800 ___ 1,100 in 2025.",
+      "answers": [
+        "of … in",
+        "in … by",
+        "at … of",
+        "from … to"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "There was an increase ___ 300 passengers a day.",
+      "answers": [
+        "in",
+        "at",
+        "on",
+        "of"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "There was a moderate rise ___ room prices.",
+      "answers": [
+        "of",
+        "by",
+        "in",
+        "to"
+      ],
+      "correct": [
+        3
+      ],
+      "time": 20
+    },
+    {
+      "q": "Which one is correct?",
+      "answers": [
+        "Bookings declined significantly.",
+        "Bookings declined significant.",
+        "Bookings were declined significantly.",
+        "Bookings significant declined."
+      ],
+      "correct": [
+        1
+      ],
+      "time": 25
+    },
+    {
+      "q": "Which one is a TREND sentence?",
+      "answers": [
+        "Our buses are new and clean.",
+        "We plan to add more buses.",
+        "Passengers love our app.",
+        "Passenger numbers climbed steadily in 2025."
+      ],
+      "correct": [
+        4
+      ],
+      "time": 30
+    },
+    {
+      "q": "The hotel ___ its room prices last month.",
+      "answers": [
+        "rose",
+        "risen",
+        "was risen",
+        "raised"
+      ],
+      "correct": [
+        4
+      ],
+      "time": 20
+    },
+    {
+      "q": "Gym visits ___ slightly in October 2025.",
+      "answers": [
+        "fluctuate",
+        "fluctuated",
+        "fluctuates",
+        "were fluctuated"
+      ],
+      "correct": [
+        2
+      ],
+      "time": 20
+    }
+  ]
+}
