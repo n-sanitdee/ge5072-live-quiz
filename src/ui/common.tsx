@@ -1,6 +1,18 @@
 import {type ReactNode, useEffect, useState} from 'react';
 
-export const APP_NAME = 'GE5072 Live Quiz';
+/** The app serves more than one course: the course code comes from the chosen set (QuestionSet.course). */
+export const APP_NAME = 'Hakoot';
+
+/** "Hakoot" + the course of the game that is open. */
+export function Brand({course, small}: {course?: string; small?: boolean}) {
+  const inner = (
+    <>
+      {APP_NAME}
+      {course && <span className="brand-course">{course}</span>}
+    </>
+  );
+  return small ? <span className="brand small">{inner}</span> : <h1 className="brand">{inner}</h1>;
+}
 
 /** The four answer shapes, in answer order: triangle, diamond, circle, square. */
 export function Shape({k, size = 40}: {k: number; size?: number}) {

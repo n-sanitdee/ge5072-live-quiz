@@ -8,7 +8,7 @@ export const MAX_TIME = 240;
 
 /**
  * JSON on disk uses answer NUMBERS (1 = first answer), like the spreadsheet:
- * {"title": "...", "questions": [{"q": "...", "answers": ["a","b","c","d"], "correct": [2], "time": 20}]}
+ * {"course": "GE5071", "title": "...", "questions": [{"q": "...", "answers": ["a","b","c","d"], "correct": [2], "time": 20}]}
  */
 type FileQuestion = {q?: unknown; question?: unknown; answers?: unknown; correct?: unknown; time?: unknown};
 
@@ -50,10 +50,12 @@ export function parseSetJson(text: string, fallbackTitle = 'Question set'): Ques
   } catch {
     throw new Error('This file is not valid JSON.');
   }
-  const obj = (Array.isArray(data) ? {questions: data} : data) as {title?: unknown; questions?: unknown};
+  const obj = (Array.isArray(data) ? {questions: data} : data) as {title?: unknown; course?: unknown; questions?: unknown};
   if (!obj || !Array.isArray(obj.questions) || !obj.questions.length) throw new Error('No questions found ("questions": [...]).');
+  const course = clean(obj.course).slice(0, 12);
   return {
     title: clean(obj.title) || fallbackTitle,
+    ...(course ? {course} : {}),
     questions: obj.questions.map((q, k) => toQuestion(q as FileQuestion, k + 1)),
   };
 }
@@ -88,6 +90,7 @@ export function parseSetXlsx(data: Uint8Array, fallbackTitle = 'Question set'): 
 export function toFileJson(set: QuestionSet): string {
   return JSON.stringify(
     {
+      ...(set.course ? {course: set.course} : {}),
       title: set.title,
       questions: set.questions.map((q) => ({
         q: q.q,

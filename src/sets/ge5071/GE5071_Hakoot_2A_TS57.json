@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 5 · 2A · Have You Ever? · TS57",
+ "questions": [
+  {
+   "q": "Taking off your shoes at home is a Thai ___.",
+   "answers": [
+    "custom",
+    "traffic",
+    "grain",
+    "diet"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "It’s ___ to say “thank you” when someone helps you.",
+   "answers": [
+    "rude",
+    "noisy",
+    "polite",
+    "extinct"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "She ___ to Korea last December.",
+   "answers": [
+    "went",
+    "goes",
+    "has been",
+    "has gone"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "___ you ever ridden an elephant?",
+   "answers": [
+    "Do",
+    "Have",
+    "Are",
+    "Did"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "My cousin ___ never tried coffee.",
+   "answers": [
+    "have",
+    "did",
+    "is",
+    "has"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "They have lived in this house ___ ten years.",
+   "answers": [
+    "in",
+    "since",
+    "ago",
+    "for"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "I ___ this movie three times.",
+   "answers": [
+    "have saw",
+    "have seen",
+    "see",
+    "seen"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "We’ve known each other ___ 2019.",
+   "answers": [
+    "for",
+    "at",
+    "since",
+    "from"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  }
+ ]
+}

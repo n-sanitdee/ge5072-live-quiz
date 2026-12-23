@@ -1,6 +1,8 @@
-# GE5072 Live Quiz
+# Hakoot
 
-A live classroom quiz for GE5072/GE072 Business English. The teacher runs the game on the projector; every student
+A live classroom quiz for GE5071/GE071 and GE5072/GE072 at UTCC. The repo and the web address keep their first name,
+`ge5072-live-quiz`, because old posts and QR codes point to them; the screens say **Hakoot** and the course of the
+chosen game. The teacher runs the game on the projector; every student
 plays on their own phone. There is no player limit beyond the database's 100 connections, and students don't
 install anything or log in.
 
@@ -18,11 +20,15 @@ install anything or log in.
 **Before class:** open the teacher link on the projector laptop (bookmark it). Use Chrome, Edge or Safari, and
 press ⛶ for full screen.
 
-1. **Pick a question set.** Click the built-in warm-up whose name starts with your section code (BS11, TS66,
-   CA50, AC21; CA48 + EC30 already played theirs). Each section has its own set. The lesson sets come after the
-   warm-ups: **Wk13 · Sentence Check (Company Profile)** (10 questions) and **Wk14 · Verb or Noun? (Describing
-   Trends)** (12 questions), the same set for every section. To use another set, click
-   **Load a file** and choose a `.xlsx` in the Kahoot-style template (header on row 8, questions from row 9:
+1. **Pick a game.** The page has one folder per course:
+   - **GE5071 · Semester 2/2026** (open): one line per week and lesson, with the same reference as the slides, for
+     example **Wk 2 · 1A**. Click your section on that line. Each section has its own version (the same questions in
+     another order), so nothing is chosen for you; the full name, for example *Wk 2 · 1A · Every Day or Right Now? ·
+     BS11*, shows above **Create game**, in the lobby, on the phones, and on the results. BS11 plays 4A and 5A in
+     another week, and CP, X1, and X2 are self-study for BS11.
+   - **GE5072 · Semester 1/2026** (closed): all the sets from last semester.
+
+   To use another set, click **Load a file** and choose a `.xlsx` in the Kahoot-style template (header on row 8, questions from row 9:
    question, answers 1–4, time limit, correct answer number) or a `.json` set. A loaded file stays in this browser
    only; phones get each question when it is shown, and the correct answer only after time is up.
 2. **Settings (optional).** Reading time before answers open (default 5 s), streak bonus (default +100 per correct
@@ -60,14 +66,19 @@ the database server's clock, so a phone with a wrong clock can't gain or lose ti
 
 ## Question sets
 
-Built-in sets live in [`src/sets/`](src/sets/) and are listed in [`src/sets/index.ts`](src/sets/index.ts).
+Built-in sets live in [`src/sets/`](src/sets/) and are listed in [`src/sets/index.ts`](src/sets/index.ts). The 56
+GE5071 games (14 games x 4 sections) are exact copies of the files in the course folder: change them there
+(`Teaching Slides/_toolkit/build_hakoot.py`), then run `sh scripts/sync-ge5071.sh`. The list on the teacher page comes
+from their titles, `Wk <week> · <slide code> · <name> · <section>`.
 **This repository is public, so anyone can read the built-in warm-up sets and their answers.** Real quiz sets should be loaded from a
 file on the host screen instead.
 
-JSON format (answer numbers start at 1, like the spreadsheet; 2–4 answers; time 5–240 s):
+JSON format (answer numbers start at 1, like the spreadsheet; 2–4 answers; time 5–240 s; `course` is optional and
+shows beside the app name):
 
 ```json
 {
+  "course": "GE5071",
   "title": "My set",
   "questions": [
     {"q": "Which sentence is correct?", "answers": ["A", "B", "C", "D"], "correct": [2], "time": 20}
@@ -141,6 +152,8 @@ npm install
 npm run emulators      # local Firebase emulators (needs Java 21+); keep running
 npm run dev:emu        # app on http://localhost:5173 (students) and http://localhost:5173/#host
 node tests/rules-test.ts                    # security-rules checks
+node tests/browser-test.ts                  # projector + Android + iPhone screens
+node tests/ge5071-test.ts                   # the course folders and the GE5071 games
 node tests/load-test.ts --players 60        # 60 simulated phones play the whole warm-up set
 node tests/load-test.ts --players 60 --live # the same against the real Firebase project
 ```

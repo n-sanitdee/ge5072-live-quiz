@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 11 · R3 · City Review · TS61",
+ "questions": [
+  {
+   "q": "Before you ___ the street, look both ways.",
+   "answers": [
+    "cross",
+    "crossing",
+    "will cross",
+    "crossed"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Where is the strong sound in “population”?",
+   "answers": [
+    "poPUlation",
+    "popuLAtion",
+    "populaTION",
+    "POpulation"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Buses, trains, and boats are public ___.",
+   "answers": [
+    "education",
+    "transportation",
+    "population",
+    "pollution"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Please walk on the ___, not on the road.",
+   "answers": [
+    "speed limit",
+    "traffic",
+    "vehicle",
+    "sidewalk"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "I live in a quiet ___ with friendly people.",
+   "answers": [
+    "million",
+    "vehicle",
+    "traffic",
+    "neighborhood"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which is the best topic sentence?",
+   "answers": [
+    "The park opens at six.",
+    "There is one park.",
+    "Parks make city life better.",
+    "I went to a park."
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "We ___ use so much plastic in 2050, I hope.",
+   "answers": [
+    "didn’t",
+    "haven’t",
+    "won’t",
+    "aren’t"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "My town ___ more hospitals in the future.",
+   "answers": [
+    "will need",
+    "will needs",
+    "needing",
+    "will be need"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  }
+ ]
+}

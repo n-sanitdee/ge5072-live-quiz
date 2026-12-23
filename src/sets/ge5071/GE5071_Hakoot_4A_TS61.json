@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 12 · 4A · Compare It! · TS61",
+ "questions": [
+  {
+   "q": "My cold is ___ today than yesterday.",
+   "answers": [
+    "badder",
+    "the worst",
+    "worse",
+    "more bad"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Doi Inthanon is ___ mountain in Thailand.",
+   "answers": [
+    "the most high",
+    "the highest",
+    "higher",
+    "as high as"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Your elbow and your knee are ___.",
+   "answers": [
+    "veins",
+    "lungs",
+    "stomachs",
+    "joints"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "This chair is as comfortable ___ that one.",
+   "answers": [
+    "like",
+    "than",
+    "more",
+    "as"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Your ___ help you breathe.",
+   "answers": [
+    "lungs",
+    "muscles",
+    "kidneys",
+    "bones"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "A train is ___ a bicycle.",
+   "answers": [
+    "more fast than",
+    "faster than",
+    "as fast",
+    "fastest than"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "For me, reading is ___ than shopping.",
+   "answers": [
+    "more relaxing",
+    "as relaxing",
+    "relaxinger",
+    "most relaxing"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "She is busyest person I know.",
+    "She is the busier person I know.",
+    "She is the busiest person I know.",
+    "She is the most busiest person I know."
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  }
+ ]
+}

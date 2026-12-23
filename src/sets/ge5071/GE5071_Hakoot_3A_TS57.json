@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 9 · 3A · In Ten Years · TS57",
+ "questions": [
+  {
+   "q": "___ the city build more parks?",
+   "answers": [
+    "Are",
+    "Will",
+    "Does will",
+    "Is"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "A person who walks on the street is a ___.",
+   "answers": [
+    "pedestrian",
+    "population",
+    "vehicle",
+    "neighborhood"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "The new train ___ fast and quiet.",
+   "answers": [
+    "will is",
+    "will",
+    "be",
+    "will be"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "In 2040, people ___ smaller cars.",
+   "answers": [
+    "will drives",
+    "will to drive",
+    "driving",
+    "will drive"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Cars, trucks, and buses are ___.",
+   "answers": [
+    "sidewalks",
+    "vehicles",
+    "pedestrians",
+    "buildings"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which one means “I think yes, but I’m not 100% sure”?",
+   "answers": [
+    "It will rain.",
+    "It is raining.",
+    "It will probably rain.",
+    "It won’t rain."
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Don’t worry. I ___ forget your birthday.",
+   "answers": [
+    "won’t",
+    "wasn’t",
+    "not will",
+    "don’t will"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "It was so ___ that we couldn’t find a seat.",
+   "answers": [
+    "quiet",
+    "cheap",
+    "crowded",
+    "empty"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  }
+ ]
+}

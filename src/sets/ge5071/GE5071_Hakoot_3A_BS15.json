@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 9 · 3A · In Ten Years · BS15",
+ "questions": [
+  {
+   "q": "Cars, trucks, and buses are ___.",
+   "answers": [
+    "vehicles",
+    "sidewalks",
+    "pedestrians",
+    "buildings"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "It was so ___ that we couldn’t find a seat.",
+   "answers": [
+    "cheap",
+    "empty",
+    "crowded",
+    "quiet"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which one means “I think yes, but I’m not 100% sure”?",
+   "answers": [
+    "It will rain.",
+    "It is raining.",
+    "It will probably rain.",
+    "It won’t rain."
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "___ the city build more parks?",
+   "answers": [
+    "Will",
+    "Are",
+    "Is",
+    "Does will"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "A person who walks on the street is a ___.",
+   "answers": [
+    "population",
+    "vehicle",
+    "neighborhood",
+    "pedestrian"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Don’t worry. I ___ forget your birthday.",
+   "answers": [
+    "wasn’t",
+    "won’t",
+    "not will",
+    "don’t will"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "The new train ___ fast and quiet.",
+   "answers": [
+    "will is",
+    "be",
+    "will",
+    "will be"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "In 2040, people ___ smaller cars.",
+   "answers": [
+    "driving",
+    "will drive",
+    "will drives",
+    "will to drive"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  }
+ ]
+}

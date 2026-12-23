@@ -90,7 +90,7 @@ export class HostEngine {
           [`games/${pin}`]: {
             meta: {hostUid: uid, createdAt: serverTimestamp()},
             host: {set, settings} satisfies HostDoc,
-            pub: {state, settings: pubSettings, title: set.title},
+            pub: {state, settings: pubSettings, title: set.title, ...(set.course ? {course: set.course} : {})},
           },
         });
       } catch (e) {
@@ -405,6 +405,7 @@ export class HostEngine {
 export function normaliseSet(set: QuestionSet): QuestionSet {
   return {
     title: set.title,
+    ...(set.course ? {course: set.course} : {}),
     questions: (set.questions ?? []).map((q) => ({
       ...q,
       answers: [0, 1, 2, 3].map((k) => (q.answers ?? [])[k] ?? ''),

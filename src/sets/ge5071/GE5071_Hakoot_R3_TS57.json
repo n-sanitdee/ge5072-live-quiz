@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 11 · R3 · City Review · TS57",
+ "questions": [
+  {
+   "q": "Which is the best topic sentence?",
+   "answers": [
+    "There is one park.",
+    "I went to a park.",
+    "Parks make city life better.",
+    "The park opens at six."
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "My town ___ more hospitals in the future.",
+   "answers": [
+    "will be need",
+    "will needs",
+    "needing",
+    "will need"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Please walk on the ___, not on the road.",
+   "answers": [
+    "vehicle",
+    "traffic",
+    "sidewalk",
+    "speed limit"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "We ___ use so much plastic in 2050, I hope.",
+   "answers": [
+    "won’t",
+    "didn’t",
+    "aren’t",
+    "haven’t"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Where is the strong sound in “population”?",
+   "answers": [
+    "POpulation",
+    "popuLAtion",
+    "poPUlation",
+    "populaTION"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Before you ___ the street, look both ways.",
+   "answers": [
+    "crossed",
+    "will cross",
+    "crossing",
+    "cross"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Buses, trains, and boats are public ___.",
+   "answers": [
+    "transportation",
+    "population",
+    "pollution",
+    "education"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "I live in a quiet ___ with friendly people.",
+   "answers": [
+    "traffic",
+    "neighborhood",
+    "vehicle",
+    "million"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  }
+ ]
+}

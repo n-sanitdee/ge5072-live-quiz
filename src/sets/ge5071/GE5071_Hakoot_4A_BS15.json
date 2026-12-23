@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 12 · 4A · Compare It! · BS15",
+ "questions": [
+  {
+   "q": "My cold is ___ today than yesterday.",
+   "answers": [
+    "worse",
+    "badder",
+    "the worst",
+    "more bad"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "A train is ___ a bicycle.",
+   "answers": [
+    "as fast",
+    "more fast than",
+    "fastest than",
+    "faster than"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "This chair is as comfortable ___ that one.",
+   "answers": [
+    "as",
+    "more",
+    "like",
+    "than"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "For me, reading is ___ than shopping.",
+   "answers": [
+    "relaxinger",
+    "most relaxing",
+    "as relaxing",
+    "more relaxing"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "She is the busier person I know.",
+    "She is the most busiest person I know.",
+    "She is the busiest person I know.",
+    "She is busyest person I know."
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Your elbow and your knee are ___.",
+   "answers": [
+    "veins",
+    "lungs",
+    "joints",
+    "stomachs"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Your ___ help you breathe.",
+   "answers": [
+    "bones",
+    "lungs",
+    "muscles",
+    "kidneys"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Doi Inthanon is ___ mountain in Thailand.",
+   "answers": [
+    "higher",
+    "the highest",
+    "the most high",
+    "as high as"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  }
+ ]
+}

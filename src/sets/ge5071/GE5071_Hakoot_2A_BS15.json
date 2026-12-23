@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 5 · 2A · Have You Ever? · BS15",
+ "questions": [
+  {
+   "q": "They have lived in this house ___ ten years.",
+   "answers": [
+    "since",
+    "ago",
+    "for",
+    "in"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "It’s ___ to say “thank you” when someone helps you.",
+   "answers": [
+    "polite",
+    "rude",
+    "extinct",
+    "noisy"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Taking off your shoes at home is a Thai ___.",
+   "answers": [
+    "grain",
+    "diet",
+    "traffic",
+    "custom"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "We’ve known each other ___ 2019.",
+   "answers": [
+    "for",
+    "since",
+    "at",
+    "from"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "I ___ this movie three times.",
+   "answers": [
+    "have seen",
+    "see",
+    "seen",
+    "have saw"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "My cousin ___ never tried coffee.",
+   "answers": [
+    "is",
+    "did",
+    "has",
+    "have"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "___ you ever ridden an elephant?",
+   "answers": [
+    "Do",
+    "Are",
+    "Did",
+    "Have"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "She ___ to Korea last December.",
+   "answers": [
+    "goes",
+    "went",
+    "has gone",
+    "has been"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  }
+ ]
+}

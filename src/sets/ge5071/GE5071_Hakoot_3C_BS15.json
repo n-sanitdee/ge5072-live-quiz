@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 10 · 3C · Before and After · BS15",
+ "questions": [
+  {
+   "q": "I’ll text you ___ I arrive.",
+   "answers": [
+    "during",
+    "when",
+    "ago",
+    "before that"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "As soon as he ___, we’ll start the meeting.",
+   "answers": [
+    "come",
+    "came",
+    "will come",
+    "comes"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "“I’ll buy the tickets before I go home.” What is first?",
+   "answers": [
+    "go home",
+    "buy the tickets",
+    "we don’t know",
+    "both together"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Before she leaves, she ___ the lights.",
+   "answers": [
+    "will turn off",
+    "turning off",
+    "turned off",
+    "has turn off"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "After I ___ work, I’ll go to the gym.",
+   "answers": [
+    "will finish",
+    "finished",
+    "finish",
+    "finishing"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "You can see paintings at an ___.",
+   "answers": [
+    "sports arena",
+    "office",
+    "art museum",
+    "airport"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "After we will eat, we study.",
+    "After we eat we’ll studying.",
+    "After we ate, we’ll studied.",
+    "After we eat, we’ll study."
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "One bad point of city life is ___.",
+   "answers": [
+    "air pollution",
+    "fast trains",
+    "museums",
+    "good jobs"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  }
+ ]
+}

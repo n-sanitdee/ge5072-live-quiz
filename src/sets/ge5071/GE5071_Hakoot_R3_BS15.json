@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 11 · R3 · City Review · BS15",
+ "questions": [
+  {
+   "q": "Buses, trains, and boats are public ___.",
+   "answers": [
+    "pollution",
+    "transportation",
+    "education",
+    "population"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "My town ___ more hospitals in the future.",
+   "answers": [
+    "will needs",
+    "needing",
+    "will be need",
+    "will need"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Where is the strong sound in “population”?",
+   "answers": [
+    "populaTION",
+    "POpulation",
+    "poPUlation",
+    "popuLAtion"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which is the best topic sentence?",
+   "answers": [
+    "Parks make city life better.",
+    "There is one park.",
+    "The park opens at six.",
+    "I went to a park."
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "I live in a quiet ___ with friendly people.",
+   "answers": [
+    "traffic",
+    "neighborhood",
+    "vehicle",
+    "million"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "We ___ use so much plastic in 2050, I hope.",
+   "answers": [
+    "aren’t",
+    "didn’t",
+    "won’t",
+    "haven’t"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Before you ___ the street, look both ways.",
+   "answers": [
+    "crossing",
+    "will cross",
+    "cross",
+    "crossed"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Please walk on the ___, not on the road.",
+   "answers": [
+    "sidewalk",
+    "vehicle",
+    "speed limit",
+    "traffic"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  }
+ ]
+}

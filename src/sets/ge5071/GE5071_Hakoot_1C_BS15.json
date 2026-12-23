@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 3 · 1C · Then or Every Day? · BS15",
+ "questions": [
+  {
+   "q": "Ploy usually ___ tea, but yesterday she had milk.",
+   "answers": [
+    "drank",
+    "is drinking",
+    "drinks",
+    "drink"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Eggs, fish, and beans have a lot of ___.",
+   "answers": [
+    "sugar",
+    "grains",
+    "salt",
+    "protein"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "My uncle ___ this cake two days ago.",
+   "answers": [
+    "made",
+    "making",
+    "makes",
+    "maked"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "Did she buy any fruit?",
+    "Did she buys any fruit?",
+    "Does she bought any fruit?",
+    "Did she bought any fruit?"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "I ___ like the soup. It was too salty.",
+   "answers": [
+    "wasn’t",
+    "didn’t",
+    "don’t",
+    "not"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Last night, we ___ at a noodle shop.",
+   "answers": [
+    "eaten",
+    "eat",
+    "eating",
+    "ate"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which food is a dairy food?",
+   "answers": [
+    "rice",
+    "bread",
+    "cheese",
+    "chicken"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "___ you cook dinner yesterday?",
+   "answers": [
+    "Are",
+    "Did",
+    "Were",
+    "Do"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  }
+ ]
+}

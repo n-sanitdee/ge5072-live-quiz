@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 5 · 2A · Have You Ever? · BS11",
+ "questions": [
+  {
+   "q": "We’ve known each other ___ 2019.",
+   "answers": [
+    "from",
+    "at",
+    "for",
+    "since"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Taking off your shoes at home is a Thai ___.",
+   "answers": [
+    "grain",
+    "traffic",
+    "custom",
+    "diet"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "She ___ to Korea last December.",
+   "answers": [
+    "went",
+    "has been",
+    "goes",
+    "has gone"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "They have lived in this house ___ ten years.",
+   "answers": [
+    "ago",
+    "since",
+    "for",
+    "in"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "My cousin ___ never tried coffee.",
+   "answers": [
+    "have",
+    "has",
+    "is",
+    "did"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "___ you ever ridden an elephant?",
+   "answers": [
+    "Have",
+    "Are",
+    "Do",
+    "Did"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "It’s ___ to say “thank you” when someone helps you.",
+   "answers": [
+    "extinct",
+    "polite",
+    "rude",
+    "noisy"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "I ___ this movie three times.",
+   "answers": [
+    "have saw",
+    "see",
+    "seen",
+    "have seen"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  }
+ ]
+}

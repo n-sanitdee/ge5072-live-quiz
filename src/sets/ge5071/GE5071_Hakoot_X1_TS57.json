@@ -1,0 +1,136 @@
+{
+ "course": "GE5071",
+ "title": "Wk 16 · X1 · Exam Review: Units 1–2 · TS57",
+ "questions": [
+  {
+   "q": "My roommate usually ___ to bed at eleven.",
+   "answers": [
+    "is going",
+    "go",
+    "goes",
+    "going"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 25
+  },
+  {
+   "q": "Listen! Someone ___ at the door.",
+   "answers": [
+    "has knock",
+    "knocks",
+    "knock",
+    "is knocking"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 25
+  },
+  {
+   "q": "I love sweets, ___ cookies and ice cream.",
+   "answers": [
+    "such as",
+    "for example they",
+    "because of",
+    "in addition"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "I ___ snow before. This is my first time!",
+   "answers": [
+    "haven’t never seen",
+    "never see",
+    "didn’t saw",
+    "have never seen"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 25
+  },
+  {
+   "q": "A ___ of fruit means many different kinds.",
+   "answers": [
+    "custom",
+    "variety",
+    "grain",
+    "diet"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  },
+  {
+   "q": "Kim has studied Thai ___ six months.",
+   "answers": [
+    "yet",
+    "since",
+    "for",
+    "ago"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 25
+  },
+  {
+   "q": "Which question starts a friendly conversation?",
+   "answers": [
+    "Are you enjoying the party?",
+    "Why are you so tired and old?",
+    "How much is your rent?",
+    "What is your religion?"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "Dad ___ his keys an hour ago.",
+   "answers": [
+    "lost",
+    "lose",
+    "has lost",
+    "loses"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "How ___ you learn to swim?",
+   "answers": [
+    "are",
+    "did",
+    "have",
+    "was"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  },
+  {
+   "q": "If people speak a language very well, they are ___.",
+   "answers": [
+    "extinct",
+    "fluent",
+    "special",
+    "common"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  }
+ ]
+}

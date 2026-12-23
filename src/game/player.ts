@@ -82,6 +82,16 @@ export async function checkGame(db: Database, pin: string): Promise<JoinError | 
   }
 }
 
+/** What the join screen shows, so students see that they are in the right game: course + set name. */
+export async function gameInfo(db: Database, pin: string): Promise<{title: string; course: string} | null> {
+  try {
+    const [title, course] = await Promise.all([get(ref(db, `games/${pin}/pub/title`)), get(ref(db, `games/${pin}/pub/course`))]);
+    return title.exists() ? {title: String(title.val()), course: String(course.val() ?? '')} : null;
+  } catch {
+    return null;
+  }
+}
+
 export class PlayerClient {
   db: Database;
   pin: string;

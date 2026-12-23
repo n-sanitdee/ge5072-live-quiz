@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 11 · R3 · City Review · BS11",
+ "questions": [
+  {
+   "q": "We ___ use so much plastic in 2050, I hope.",
+   "answers": [
+    "didn’t",
+    "won’t",
+    "haven’t",
+    "aren’t"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Where is the strong sound in “population”?",
+   "answers": [
+    "popuLAtion",
+    "POpulation",
+    "poPUlation",
+    "populaTION"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Buses, trains, and boats are public ___.",
+   "answers": [
+    "education",
+    "pollution",
+    "population",
+    "transportation"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Please walk on the ___, not on the road.",
+   "answers": [
+    "vehicle",
+    "speed limit",
+    "sidewalk",
+    "traffic"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which is the best topic sentence?",
+   "answers": [
+    "Parks make city life better.",
+    "I went to a park.",
+    "There is one park.",
+    "The park opens at six."
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Before you ___ the street, look both ways.",
+   "answers": [
+    "will cross",
+    "cross",
+    "crossing",
+    "crossed"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "I live in a quiet ___ with friendly people.",
+   "answers": [
+    "vehicle",
+    "million",
+    "traffic",
+    "neighborhood"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "My town ___ more hospitals in the future.",
+   "answers": [
+    "will be need",
+    "needing",
+    "will need",
+    "will needs"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  }
+ ]
+}

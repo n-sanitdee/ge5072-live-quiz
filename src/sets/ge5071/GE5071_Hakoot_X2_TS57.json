@@ -1,0 +1,136 @@
+{
+ "course": "GE5071",
+ "title": "Wk 17 · X2 · Exam Review: Units 3–5 · TS57",
+ "questions": [
+  {
+   "q": "I dropped my phone while I ___ the stairs.",
+   "answers": [
+    "was climbing",
+    "am climbing",
+    "were climbing",
+    "climbed up it"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "Blood goes to and from the heart in arteries and ___.",
+   "answers": [
+    "bones",
+    "genes",
+    "veins",
+    "joints"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 25
+  },
+  {
+   "q": "The bridge ___ next year.",
+   "answers": [
+    "opening",
+    "will opens",
+    "opened",
+    "will open"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 25
+  },
+  {
+   "q": "Cars must stop so that people can use the ___.",
+   "answers": [
+    "goal",
+    "crosswalk",
+    "population",
+    "stomach"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  },
+  {
+   "q": "Sleeping well is as important ___ eating well.",
+   "answers": [
+    "as",
+    "so",
+    "than",
+    "like"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "“To deal with a problem” means to ___ it.",
+   "answers": [
+    "forget",
+    "manage",
+    "make",
+    "buy"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  },
+  {
+   "q": "This is ___ phone in the shop.",
+   "answers": [
+    "as cheap",
+    "the most cheap",
+    "cheaper",
+    "the cheapest"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 25
+  },
+  {
+   "q": "Which -ed word has an extra beat?",
+   "answers": [
+    "walked",
+    "saved",
+    "wanted",
+    "helped"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 25
+  },
+  {
+   "q": "As soon as the rain ___, we’ll leave.",
+   "answers": [
+    "stop",
+    "stops",
+    "stopped",
+    "will stop"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  },
+  {
+   "q": "What ___ you doing at nine last night?",
+   "answers": [
+    "were",
+    "did",
+    "are",
+    "was"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  }
+ ]
+}

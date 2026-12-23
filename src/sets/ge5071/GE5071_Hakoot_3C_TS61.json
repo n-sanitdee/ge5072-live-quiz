@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 10 · 3C · Before and After · TS61",
+ "questions": [
+  {
+   "q": "One bad point of city life is ___.",
+   "answers": [
+    "fast trains",
+    "good jobs",
+    "museums",
+    "air pollution"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "You can see paintings at an ___.",
+   "answers": [
+    "office",
+    "sports arena",
+    "art museum",
+    "airport"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "After I ___ work, I’ll go to the gym.",
+   "answers": [
+    "finishing",
+    "finish",
+    "finished",
+    "will finish"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "As soon as he ___, we’ll start the meeting.",
+   "answers": [
+    "will come",
+    "comes",
+    "came",
+    "come"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "I’ll text you ___ I arrive.",
+   "answers": [
+    "when",
+    "ago",
+    "during",
+    "before that"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "After we eat, we’ll study.",
+    "After we will eat, we study.",
+    "After we ate, we’ll studied.",
+    "After we eat we’ll studying."
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Before she leaves, she ___ the lights.",
+   "answers": [
+    "turning off",
+    "turned off",
+    "will turn off",
+    "has turn off"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "“I’ll buy the tickets before I go home.” What is first?",
+   "answers": [
+    "go home",
+    "both together",
+    "we don’t know",
+    "buy the tickets"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  }
+ ]
+}

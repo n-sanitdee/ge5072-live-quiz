@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 6 · 2C · Four Small Words · TS61",
+ "questions": [
+  {
+   "q": "Which question is good for small talk?",
+   "answers": [
+    "Why aren’t you married?",
+    "How do you like this weather?",
+    "How much money do you make?",
+    "How old are you?"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "My father has ___ used TikTok. He doesn’t like it.",
+   "answers": [
+    "ever",
+    "already not",
+    "yet",
+    "never"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "I’m not hungry. I’ve ___ eaten.",
+   "answers": [
+    "not",
+    "ever",
+    "already",
+    "yet"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Have you ___ been on a plane?",
+   "answers": [
+    "never not",
+    "yet",
+    "ever",
+    "since"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Have you finished your homework ___?",
+   "answers": [
+    "ever",
+    "already not",
+    "never",
+    "yet"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "She hasn’t called yet.",
+    "She hasn’t yet call.",
+    "She didn’t called yet.",
+    "She has yet called not."
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "“I’ve never been to Bali.” — “___”",
+   "answers": [
+    "Me neither.",
+    "Me, too.",
+    "Yes, I am.",
+    "I do."
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "“Have you eaten?” — “Not yet. ___”",
+   "answers": [
+    "How old are you?",
+    "How about you?",
+    "How are you?",
+    "How do you do?"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  }
+ ]
+}

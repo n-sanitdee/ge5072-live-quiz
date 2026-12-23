@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 12 · 5A · When or While? · BS11",
+ "questions": [
+  {
+   "q": "I ___ TV when you called.",
+   "answers": [
+    "were watching",
+    "watch",
+    "am watching",
+    "was watching"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "We ___ dinner at seven last night.",
+   "answers": [
+    "was having",
+    "have",
+    "were having",
+    "are having"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "While they were playing, it ___ to rain.",
+   "answers": [
+    "started",
+    "starts",
+    "was starting",
+    "start"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "___ it was cold, we went swimming.",
+   "answers": [
+    "Because",
+    "So",
+    "While was",
+    "Although"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "I knowed the answer.",
+    "I knew the answer.",
+    "I were knowing the answer.",
+    "I was knowing the answer."
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "She trained every day and ___ her goal.",
+   "answers": [
+    "achieved",
+    "convinced",
+    "increased",
+    "avoided"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "She hurt her foot ___ she was dancing.",
+   "answers": [
+    "during",
+    "ago",
+    "while",
+    "when did"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "He was sleeping ___ the phone rang.",
+   "answers": [
+    "although",
+    "when",
+    "while was",
+    "since"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  }
+ ]
+}

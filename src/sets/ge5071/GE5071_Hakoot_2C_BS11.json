@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 6 · 2C · Four Small Words · BS11",
+ "questions": [
+  {
+   "q": "“Have you eaten?” — “Not yet. ___”",
+   "answers": [
+    "How about you?",
+    "How do you do?",
+    "How old are you?",
+    "How are you?"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "“I’ve never been to Bali.” — “___”",
+   "answers": [
+    "Me neither.",
+    "I do.",
+    "Me, too.",
+    "Yes, I am."
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Have you finished your homework ___?",
+   "answers": [
+    "already not",
+    "never",
+    "ever",
+    "yet"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Have you ___ been on a plane?",
+   "answers": [
+    "since",
+    "ever",
+    "yet",
+    "never not"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "She hasn’t yet call.",
+    "She didn’t called yet.",
+    "She hasn’t called yet.",
+    "She has yet called not."
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "My father has ___ used TikTok. He doesn’t like it.",
+   "answers": [
+    "ever",
+    "yet",
+    "never",
+    "already not"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which question is good for small talk?",
+   "answers": [
+    "Why aren’t you married?",
+    "How much money do you make?",
+    "How old are you?",
+    "How do you like this weather?"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "I’m not hungry. I’ve ___ eaten.",
+   "answers": [
+    "ever",
+    "already",
+    "not",
+    "yet"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  }
+ ]
+}

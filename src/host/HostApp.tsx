@@ -5,8 +5,8 @@ import {openDatabase, signInHost} from '../game/fb.ts';
 import {HostEngine, type HostView} from '../game/host.ts';
 import {parseSetJson, parseSetXlsx, toFileJson} from '../game/sets.ts';
 import {DEFAULT_SETTINGS, type QuestionSet, type Settings} from '../game/types.ts';
-import {BUILT_IN_SETS} from '../sets/index.ts';
-import {APP_NAME, Bi, Shape, Spinner, ordinal, useTicker} from '../ui/common.tsx';
+import {GE5071_ROWS, GE5071_SECTIONS, GE5071_SETS, GE5072_SETS, builtInSet, weekOf} from '../sets/index.ts';
+import {APP_NAME, Bi, Brand, Shape, Spinner, ordinal, useTicker} from '../ui/common.tsx';
 import {Qr} from '../ui/Qr.tsx';
 
 const HOST_KEY = 'lq:host';
@@ -76,7 +76,7 @@ export default function HostApp() {
   if (!configured) {
     return (
       <div className="screen center pad">
-        <h1 className="brand">{APP_NAME}</h1>
+        <Brand />
         <p>Firebase is not configured yet. Fill in src/firebase-config.ts (see README → Setup).</p>
       </div>
     );
@@ -84,7 +84,7 @@ export default function HostApp() {
   if (fatal) {
     return (
       <div className="screen center pad">
-        <h1 className="brand">{APP_NAME}</h1>
+        <Brand />
         <div className="error">{fatal}</div>
       </div>
     );
@@ -126,6 +126,54 @@ export default function HostApp() {
 
 /* ------------------------------------------------------------------ setup */
 
+/** One course on the teacher page. */
+function Folder({title, note, open, children}: {title: string; note: string; open?: boolean; children: ReactNode}) {
+  return (
+    <details className="folder" open={open}>
+      <summary>
+        <b>{title}</b>
+        <small>{note}</small>
+      </summary>
+      <div className="folder-body">{children}</div>
+    </details>
+  );
+}
+
+/** GE5071: one line per week and lesson, named as on the slides ("Wk 2 · 1A"), with a button for each section. */
+function Ge5071List({choice, onPick}: {choice: string; onPick: (id: string) => void}) {
+  return (
+    <div className="games">
+      {GE5071_ROWS.map((r, k) => (
+        <div key={`${r.week}-${r.ref}`} className={`game unit-${r.ref.match(/^R?([1-5])/)?.[1] ?? 0} ${r.week !== GE5071_ROWS[k - 1]?.week ? 'new-week' : ''}`}>
+          <div className="game-name">
+            <b>
+              Wk {r.week} · {r.ref}
+            </b>
+            <span>{r.name}</span>
+            <small>{r.questions} questions</small>
+          </div>
+          <div className="game-sections">
+            {GE5071_SECTIONS.map(({code, day}) => {
+              const g = r.sections.find((s) => s.code === code);
+              return g ? (
+                <button key={code} type="button" className={`sec ${choice === g.id ? 'on' : ''}`} aria-pressed={choice === g.id} aria-label={g.set.title} onClick={() => onPick(g.id)}>
+                  {code}
+                  <small>{g.selfStudy ? 'self-study' : day}</small>
+                </button>
+              ) : (
+                <span key={code} className="sec off">
+                  {code}
+                  <small>in Wk {weekOf(r.ref, code)}</small>
+                </span>
+              );
+            })}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 function Setup({
   uid,
   resumePin,
@@ -138,13 +186,14 @@ function Setup({
   onStarted: (e: HostEngine) => void;
 }) {
   const [custom, setCustom] = useState<QuestionSet | null>(() => readLocal<QuestionSet>(CUSTOM_KEY));
-  const [choice, setChoice] = useState<string>(() => (readLocal<QuestionSet>(CUSTOM_KEY) ? 'custom' : BUILT_IN_SETS[0].id));
+  // Nothing is chosen at the start: every section has its own version, so a default would start the wrong one.
+  const [choice, setChoice] = useState('');
   const [settings, setSettings] = useState<Settings>(() => ({...DEFAULT_SETTINGS, ...readLocal<Settings>(SETTINGS_KEY)}));
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
 
-  const set = choice === 'custom' ? custom : BUILT_IN_SETS.find((s) => s.id === choice)?.set;
+  const set = choice === 'custom' ? custom : builtInSet(choice);
 
   async function loadFile(f: File) {
     setError(null);
@@ -216,8 +265,8 @@ function Setup({
   return (
     <div className="screen setup">
       <header className="setup-head">
-        <h1 className="brand">{APP_NAME}</h1>
-        <span className="muted">Host screen</span>
+        <Brand />
+        <span className="muted">Teacher page</span>
       </header>
 
       {resumePin && (
@@ -234,20 +283,27 @@ function Setup({
 
       <div className="setup-grid">
         <section className="card">
-          <h2>1. Question set</h2>
+          <h2>1. Game</h2>
+          <Folder title="GE5071 · Semester 2/2026" note={`${GE5071_SETS.length} games`} open>
+            <Ge5071List choice={choice} onPick={setChoice} />
+          </Folder>
+          <Folder title="GE5072 · Semester 1/2026" note={`${GE5072_SETS.length} sets`}>
+            <div className="set-list">
+              {GE5072_SETS.map((s, k) => (
+                <Fragment key={s.id}>
+                  {s.group !== GE5072_SETS[k - 1]?.group && <h3 className="set-group">{s.group}</h3>}
+                  <label className={`set-item ${choice === s.id ? 'on' : ''}`}>
+                    <input type="radio" name="set" checked={choice === s.id} onChange={() => setChoice(s.id)} />
+                    <span>
+                      <b>{s.set.title}</b>
+                      <small>{s.set.questions.length} questions · built in</small>
+                    </span>
+                  </label>
+                </Fragment>
+              ))}
+            </div>
+          </Folder>
           <div className="set-list">
-            {BUILT_IN_SETS.map((s, k) => (
-              <Fragment key={s.id}>
-                {s.group !== BUILT_IN_SETS[k - 1]?.group && <h3 className="set-group">{s.group}</h3>}
-                <label className={`set-item ${choice === s.id ? 'on' : ''}`}>
-                  <input type="radio" name="set" checked={choice === s.id} onChange={() => setChoice(s.id)} />
-                  <span>
-                    <b>{s.set.title}</b>
-                    <small>{s.set.questions.length} questions · built in</small>
-                  </span>
-                </label>
-              </Fragment>
-            ))}
             {custom && (
               <label className={`set-item ${choice === 'custom' ? 'on' : ''}`}>
                 <input type="radio" name="set" checked={choice === 'custom'} onChange={() => setChoice('custom')} />
@@ -261,7 +317,7 @@ function Setup({
                     e.preventDefault();
                     setCustom(null);
                     writeLocal(CUSTOM_KEY, null);
-                    setChoice(BUILT_IN_SETS[0].id);
+                    setChoice('');
                   }}
                 >
                   remove
@@ -306,7 +362,7 @@ function Setup({
           )}
         </section>
 
-        <section className="card">
+        <section className="card settings-card">
           <h2>2. Settings</h2>
           <label className="field">
             <span>Reading time before answers open (seconds)</span>
@@ -342,6 +398,16 @@ function Setup({
             the 3rd … up to +{settings.streakCap}.
           </p>
           {error && <div className="error">{error}</div>}
+          <div className={`picked ${set ? 'on' : ''}`}>
+            {set ? (
+              <>
+                <small>Selected{set.course ? ` · ${set.course}` : ''}</small>
+                <b>{set.title}</b>
+              </>
+            ) : (
+              <span>Pick a game on the left first.</span>
+            )}
+          </div>
           <button className="btn primary block big" onClick={create} disabled={!set || busy}>
             {busy ? <Spinner /> : 'Create game'}
           </button>
@@ -425,7 +491,7 @@ function Game({engine, onClosed}: {engine: HostEngine; onClosed: () => void}) {
   return (
     <div className="screen host">
       <header className="h-bar">
-        <span className="brand small">{APP_NAME}</span>
+        <Brand small course={v.set.course} />
         {s.phase !== 'lobby' && (
           <span className="chip">
             Join: <b>{shortUrl()}</b> · PIN <b>{v.pin}</b>
@@ -507,7 +573,9 @@ function Lobby({v, engine}: {v: HostView; engine: HostEngine}) {
         <Qr className="qr" text={joinUrl(v.pin)} />
       </div>
       <div className="lobby-title">
-        <b>{v.set.title}</b> · {v.set.questions.length} questions
+        <span>
+          <b>{v.set.title}</b> · {v.set.questions.length} questions
+        </span>
         <span className="count">{names.length} {names.length === 1 ? 'player' : 'players'}</span>
       </div>
       <div className="names">
@@ -652,6 +720,7 @@ function Podium({v}: {v: HostView}) {
   );
   return (
     <div className="podium">
+      <h1 className="podium-title">{v.set.title}</h1>
       <div className="pods">
         {col(second, 2)}
         {col(first, 1)}

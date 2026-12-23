@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 1 · C0 · Our Course · TS57",
+ "questions": [
+  {
+   "q": "Which coursework part has the most points?",
+   "answers": [
+    "Attendance",
+    "Speaking",
+    "Writing",
+    "Workbook reviews"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "You arrive 20 minutes late. What do you get for that class?",
+   "answers": [
+    "1.5 out of 3",
+    "2.5 out of 3",
+    "0 out of 3",
+    "3 out of 3"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Who works together in a role-play?",
+   "answers": [
+    "five people",
+    "the whole class",
+    "two people",
+    "one person"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Where do you send your speaking tasks?",
+   "answers": [
+    "LINE",
+    "email",
+    "on paper",
+    "Microsoft Teams"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "How many times can you record each speaking task?",
+   "answers": [
+    "ten",
+    "five",
+    "two",
+    "one"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "You send a task one day late. What is your score?",
+   "answers": [
+    "0",
+    "half",
+    "full",
+    "–0.5"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "How many units do we study?",
+   "answers": [
+    "six",
+    "ten",
+    "four",
+    "five"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "How many points is the final exam?",
+   "answers": [
+    "65",
+    "50",
+    "35",
+    "20"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  }
+ ]
+}

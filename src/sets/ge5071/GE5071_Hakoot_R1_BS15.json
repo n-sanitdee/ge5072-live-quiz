@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 4 · R1 · Three Tenses · BS15",
+ "questions": [
+  {
+   "q": "My grandfather ___ up at five every day.",
+   "answers": [
+    "get",
+    "got",
+    "is getting",
+    "gets"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Ton ___ eat meat. He’s a vegetarian.",
+   "answers": [
+    "didn’t to",
+    "don’t",
+    "doesn’t",
+    "isn’t"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "What ___ you doing right now?",
+   "answers": [
+    "is",
+    "are",
+    "do",
+    "did"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "The food was cheap ___ they grow their own vegetables.",
+   "answers": [
+    "for example",
+    "in addition",
+    "so",
+    "because"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Look! It ___ again.",
+   "answers": [
+    "rains",
+    "is raining",
+    "rained",
+    "rain"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which word means “food that is cooked in one way”?",
+   "answers": [
+    "dish",
+    "grain",
+    "farmer",
+    "crop"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "We ___ to Hua Hin last month.",
+   "answers": [
+    "went",
+    "have go",
+    "go",
+    "goes"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which tense indicator goes with “I cooked”?",
+   "answers": [
+    "every morning",
+    "right now",
+    "three days ago",
+    "at the moment"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  }
+ ]
+}

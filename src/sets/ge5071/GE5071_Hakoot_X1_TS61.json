@@ -1,0 +1,136 @@
+{
+ "course": "GE5071",
+ "title": "Wk 16 · X1 · Exam Review: Units 1–2 · TS61",
+ "questions": [
+  {
+   "q": "If people speak a language very well, they are ___.",
+   "answers": [
+    "extinct",
+    "fluent",
+    "common",
+    "special"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  },
+  {
+   "q": "Which question starts a friendly conversation?",
+   "answers": [
+    "How much is your rent?",
+    "What is your religion?",
+    "Are you enjoying the party?",
+    "Why are you so tired and old?"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 25
+  },
+  {
+   "q": "Kim has studied Thai ___ six months.",
+   "answers": [
+    "since",
+    "for",
+    "ago",
+    "yet"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  },
+  {
+   "q": "My roommate usually ___ to bed at eleven.",
+   "answers": [
+    "goes",
+    "go",
+    "is going",
+    "going"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "Dad ___ his keys an hour ago.",
+   "answers": [
+    "has lost",
+    "lose",
+    "loses",
+    "lost"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 25
+  },
+  {
+   "q": "Listen! Someone ___ at the door.",
+   "answers": [
+    "is knocking",
+    "has knock",
+    "knocks",
+    "knock"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "I ___ snow before. This is my first time!",
+   "answers": [
+    "have never seen",
+    "didn’t saw",
+    "never see",
+    "haven’t never seen"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "How ___ you learn to swim?",
+   "answers": [
+    "was",
+    "are",
+    "did",
+    "have"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 25
+  },
+  {
+   "q": "A ___ of fruit means many different kinds.",
+   "answers": [
+    "custom",
+    "diet",
+    "grain",
+    "variety"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 25
+  },
+  {
+   "q": "I love sweets, ___ cookies and ice cream.",
+   "answers": [
+    "for example they",
+    "such as",
+    "because of",
+    "in addition"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  }
+ ]
+}

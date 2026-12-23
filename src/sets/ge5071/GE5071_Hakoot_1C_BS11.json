@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 3 · 1C · Then or Every Day? · BS11",
+ "questions": [
+  {
+   "q": "Eggs, fish, and beans have a lot of ___.",
+   "answers": [
+    "salt",
+    "grains",
+    "protein",
+    "sugar"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "___ you cook dinner yesterday?",
+   "answers": [
+    "Were",
+    "Are",
+    "Do",
+    "Did"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which food is a dairy food?",
+   "answers": [
+    "bread",
+    "rice",
+    "cheese",
+    "chicken"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "I ___ like the soup. It was too salty.",
+   "answers": [
+    "didn’t",
+    "not",
+    "wasn’t",
+    "don’t"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Ploy usually ___ tea, but yesterday she had milk.",
+   "answers": [
+    "drink",
+    "drank",
+    "is drinking",
+    "drinks"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "Did she bought any fruit?",
+    "Did she buy any fruit?",
+    "Did she buys any fruit?",
+    "Does she bought any fruit?"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Last night, we ___ at a noodle shop.",
+   "answers": [
+    "eating",
+    "ate",
+    "eaten",
+    "eat"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "My uncle ___ this cake two days ago.",
+   "answers": [
+    "made",
+    "maked",
+    "makes",
+    "making"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  }
+ ]
+}

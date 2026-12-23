@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 9 · 3A · In Ten Years · BS11",
+ "questions": [
+  {
+   "q": "It was so ___ that we couldn’t find a seat.",
+   "answers": [
+    "quiet",
+    "cheap",
+    "empty",
+    "crowded"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which one means “I think yes, but I’m not 100% sure”?",
+   "answers": [
+    "It is raining.",
+    "It will probably rain.",
+    "It won’t rain.",
+    "It will rain."
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "A person who walks on the street is a ___.",
+   "answers": [
+    "neighborhood",
+    "vehicle",
+    "pedestrian",
+    "population"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "The new train ___ fast and quiet.",
+   "answers": [
+    "will be",
+    "will is",
+    "will",
+    "be"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Cars, trucks, and buses are ___.",
+   "answers": [
+    "vehicles",
+    "sidewalks",
+    "buildings",
+    "pedestrians"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "In 2040, people ___ smaller cars.",
+   "answers": [
+    "driving",
+    "will drives",
+    "will to drive",
+    "will drive"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "___ the city build more parks?",
+   "answers": [
+    "Are",
+    "Does will",
+    "Will",
+    "Is"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Don’t worry. I ___ forget your birthday.",
+   "answers": [
+    "not will",
+    "won’t",
+    "don’t will",
+    "wasn’t"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  }
+ ]
+}

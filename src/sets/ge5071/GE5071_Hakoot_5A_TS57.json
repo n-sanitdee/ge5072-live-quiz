@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 13 · 5A · When or While? · TS57",
+ "questions": [
+  {
+   "q": "___ it was cold, we went swimming.",
+   "answers": [
+    "Because",
+    "Although",
+    "While was",
+    "So"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "While they were playing, it ___ to rain.",
+   "answers": [
+    "was starting",
+    "starts",
+    "start",
+    "started"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "I ___ TV when you called.",
+   "answers": [
+    "watch",
+    "am watching",
+    "was watching",
+    "were watching"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "She hurt her foot ___ she was dancing.",
+   "answers": [
+    "ago",
+    "when did",
+    "during",
+    "while"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "He was sleeping ___ the phone rang.",
+   "answers": [
+    "when",
+    "since",
+    "while was",
+    "although"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "We ___ dinner at seven last night.",
+   "answers": [
+    "was having",
+    "were having",
+    "are having",
+    "have"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "She trained every day and ___ her goal.",
+   "answers": [
+    "avoided",
+    "increased",
+    "achieved",
+    "convinced"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "I knew the answer.",
+    "I knowed the answer.",
+    "I were knowing the answer.",
+    "I was knowing the answer."
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  }
+ ]
+}

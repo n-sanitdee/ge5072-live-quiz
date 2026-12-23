@@ -7,10 +7,11 @@ import {
   PlayerClient,
   type PlayerView,
   checkGame,
+  gameInfo,
   checkNickname,
   newPlayerId,
 } from '../game/player.ts';
-import {APP_NAME, Bi, Shape, Spinner, ordinal, useTicker} from '../ui/common.tsx';
+import {Bi, Brand, Shape, Spinner, ordinal, useTicker} from '../ui/common.tsx';
 
 const SAVED = 'lq:player';
 type Saved = {pin: string; pid: string; name: string};
@@ -86,6 +87,7 @@ export function PlayerApp() {
   const [error, setError] = useState<[string, string] | null>(null);
   const [busy, setBusy] = useState(false);
   const [client, setClient] = useState<PlayerClient | null>(null);
+  const [info, setInfo] = useState<{title: string; course: string} | null>(null);
   const resumed = useRef(false);
 
   // Coming back after a reload: rejoin with the same player id (keeps the score).
@@ -118,6 +120,16 @@ export function PlayerApp() {
       });
     }
   }, []);
+
+  // The game's course and name above the nickname box.
+  useEffect(() => {
+    if (step !== 'name') return setInfo(null);
+    let live = true;
+    void gameInfo(getDb(), pin).then((i) => live && setInfo(i));
+    return () => {
+      live = false;
+    };
+  }, [step]);
 
   async function submitPin(e: FormEvent) {
     e.preventDefault();
@@ -154,7 +166,7 @@ export function PlayerApp() {
   if (!configured) {
     return (
       <div className="screen center pad">
-        <h1 className="brand">{APP_NAME}</h1>
+        <Brand />
         <p>Not set up yet: the Firebase config is missing (see README).</p>
       </div>
     );
@@ -173,7 +185,8 @@ export function PlayerApp() {
 
   return (
     <div className="screen join">
-      <h1 className="brand">{APP_NAME}</h1>
+      <Brand course={step === 'name' ? info?.course : undefined} />
+      {step === 'name' && info && <div className="join-set">{info.title}</div>}
       {step === 'pin' ? (
         <form className="card" onSubmit={submitPin}>
           <label htmlFor="pin">

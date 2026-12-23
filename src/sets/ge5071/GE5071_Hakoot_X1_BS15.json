@@ -1,0 +1,136 @@
+{
+ "course": "GE5071",
+ "title": "Wk 16 · X1 · Exam Review: Units 1–2 · BS15",
+ "questions": [
+  {
+   "q": "How ___ you learn to swim?",
+   "answers": [
+    "did",
+    "was",
+    "are",
+    "have"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "I ___ snow before. This is my first time!",
+   "answers": [
+    "didn’t saw",
+    "have never seen",
+    "never see",
+    "haven’t never seen"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  },
+  {
+   "q": "Which question starts a friendly conversation?",
+   "answers": [
+    "Why are you so tired and old?",
+    "Are you enjoying the party?",
+    "What is your religion?",
+    "How much is your rent?"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  },
+  {
+   "q": "I love sweets, ___ cookies and ice cream.",
+   "answers": [
+    "because of",
+    "for example they",
+    "in addition",
+    "such as"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 25
+  },
+  {
+   "q": "If people speak a language very well, they are ___.",
+   "answers": [
+    "fluent",
+    "special",
+    "common",
+    "extinct"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "A ___ of fruit means many different kinds.",
+   "answers": [
+    "custom",
+    "grain",
+    "diet",
+    "variety"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 25
+  },
+  {
+   "q": "Dad ___ his keys an hour ago.",
+   "answers": [
+    "lose",
+    "has lost",
+    "lost",
+    "loses"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 25
+  },
+  {
+   "q": "My roommate usually ___ to bed at eleven.",
+   "answers": [
+    "go",
+    "is going",
+    "goes",
+    "going"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 25
+  },
+  {
+   "q": "Kim has studied Thai ___ six months.",
+   "answers": [
+    "for",
+    "since",
+    "ago",
+    "yet"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "Listen! Someone ___ at the door.",
+   "answers": [
+    "knock",
+    "is knocking",
+    "has knock",
+    "knocks"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  }
+ ]
+}

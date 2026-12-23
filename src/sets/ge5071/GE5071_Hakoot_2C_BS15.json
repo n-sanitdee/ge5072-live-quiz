@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 6 · 2C · Four Small Words · BS15",
+ "questions": [
+  {
+   "q": "“Have you eaten?” — “Not yet. ___”",
+   "answers": [
+    "How are you?",
+    "How do you do?",
+    "How about you?",
+    "How old are you?"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "My father has ___ used TikTok. He doesn’t like it.",
+   "answers": [
+    "already not",
+    "ever",
+    "never",
+    "yet"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "“I’ve never been to Bali.” — “___”",
+   "answers": [
+    "Yes, I am.",
+    "Me neither.",
+    "I do.",
+    "Me, too."
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which question is good for small talk?",
+   "answers": [
+    "How do you like this weather?",
+    "Why aren’t you married?",
+    "How much money do you make?",
+    "How old are you?"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Have you ___ been on a plane?",
+   "answers": [
+    "never not",
+    "since",
+    "yet",
+    "ever"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Have you finished your homework ___?",
+   "answers": [
+    "yet",
+    "ever",
+    "already not",
+    "never"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "She has yet called not.",
+    "She hasn’t called yet.",
+    "She didn’t called yet.",
+    "She hasn’t yet call."
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "I’m not hungry. I’ve ___ eaten.",
+   "answers": [
+    "yet",
+    "ever",
+    "not",
+    "already"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  }
+ ]
+}

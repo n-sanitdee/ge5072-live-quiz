@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 12 · 4A · Compare It! · TS57",
+ "questions": [
+  {
+   "q": "Doi Inthanon is ___ mountain in Thailand.",
+   "answers": [
+    "as high as",
+    "higher",
+    "the most high",
+    "the highest"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "This chair is as comfortable ___ that one.",
+   "answers": [
+    "as",
+    "more",
+    "than",
+    "like"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "For me, reading is ___ than shopping.",
+   "answers": [
+    "as relaxing",
+    "most relaxing",
+    "more relaxing",
+    "relaxinger"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "A train is ___ a bicycle.",
+   "answers": [
+    "as fast",
+    "faster than",
+    "fastest than",
+    "more fast than"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Your elbow and your knee are ___.",
+   "answers": [
+    "lungs",
+    "veins",
+    "stomachs",
+    "joints"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "She is the busiest person I know.",
+    "She is the busier person I know.",
+    "She is the most busiest person I know.",
+    "She is busyest person I know."
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "My cold is ___ today than yesterday.",
+   "answers": [
+    "badder",
+    "the worst",
+    "worse",
+    "more bad"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Your ___ help you breathe.",
+   "answers": [
+    "muscles",
+    "lungs",
+    "bones",
+    "kidneys"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 4 · R1 · Three Tenses · TS57",
+ "questions": [
+  {
+   "q": "Look! It ___ again.",
+   "answers": [
+    "rains",
+    "rain",
+    "rained",
+    "is raining"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which tense indicator goes with “I cooked”?",
+   "answers": [
+    "at the moment",
+    "right now",
+    "three days ago",
+    "every morning"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "We ___ to Hua Hin last month.",
+   "answers": [
+    "goes",
+    "have go",
+    "went",
+    "go"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which word means “food that is cooked in one way”?",
+   "answers": [
+    "grain",
+    "farmer",
+    "crop",
+    "dish"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "What ___ you doing right now?",
+   "answers": [
+    "are",
+    "is",
+    "did",
+    "do"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Ton ___ eat meat. He’s a vegetarian.",
+   "answers": [
+    "didn’t to",
+    "doesn’t",
+    "don’t",
+    "isn’t"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "My grandfather ___ up at five every day.",
+   "answers": [
+    "is getting",
+    "gets",
+    "got",
+    "get"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "The food was cheap ___ they grow their own vegetables.",
+   "answers": [
+    "because",
+    "for example",
+    "so",
+    "in addition"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  }
+ ]
+}

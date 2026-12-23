@@ -1,0 +1,136 @@
+{
+ "course": "GE5071",
+ "title": "Wk 16 · X1 · Exam Review: Units 1–2 · BS11",
+ "questions": [
+  {
+   "q": "Dad ___ his keys an hour ago.",
+   "answers": [
+    "lost",
+    "has lost",
+    "lose",
+    "loses"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "If people speak a language very well, they are ___.",
+   "answers": [
+    "fluent",
+    "special",
+    "common",
+    "extinct"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "Kim has studied Thai ___ six months.",
+   "answers": [
+    "ago",
+    "for",
+    "since",
+    "yet"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  },
+  {
+   "q": "My roommate usually ___ to bed at eleven.",
+   "answers": [
+    "going",
+    "goes",
+    "is going",
+    "go"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  },
+  {
+   "q": "I love sweets, ___ cookies and ice cream.",
+   "answers": [
+    "because of",
+    "for example they",
+    "such as",
+    "in addition"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 25
+  },
+  {
+   "q": "Which question starts a friendly conversation?",
+   "answers": [
+    "How much is your rent?",
+    "Are you enjoying the party?",
+    "What is your religion?",
+    "Why are you so tired and old?"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 25
+  },
+  {
+   "q": "Listen! Someone ___ at the door.",
+   "answers": [
+    "is knocking",
+    "knock",
+    "knocks",
+    "has knock"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 25
+  },
+  {
+   "q": "I ___ snow before. This is my first time!",
+   "answers": [
+    "haven’t never seen",
+    "never see",
+    "didn’t saw",
+    "have never seen"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 25
+  },
+  {
+   "q": "How ___ you learn to swim?",
+   "answers": [
+    "are",
+    "have",
+    "was",
+    "did"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 25
+  },
+  {
+   "q": "A ___ of fruit means many different kinds.",
+   "answers": [
+    "diet",
+    "custom",
+    "variety",
+    "grain"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 25
+  }
+ ]
+}

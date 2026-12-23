@@ -12,6 +12,8 @@ export type Question = {
 
 export type QuestionSet = {
   title: string;
+  /** "GE5071": shown beside the app name on the projector and the phones. */
+  course?: string;
   questions: Question[];
 };
 

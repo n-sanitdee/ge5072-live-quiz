@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 13 · 5A · When or While? · TS61",
+ "questions": [
+  {
+   "q": "I ___ TV when you called.",
+   "answers": [
+    "was watching",
+    "am watching",
+    "watch",
+    "were watching"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "I knowed the answer.",
+    "I knew the answer.",
+    "I was knowing the answer.",
+    "I were knowing the answer."
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "She hurt her foot ___ she was dancing.",
+   "answers": [
+    "when did",
+    "while",
+    "ago",
+    "during"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "While they were playing, it ___ to rain.",
+   "answers": [
+    "start",
+    "starts",
+    "started",
+    "was starting"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "We ___ dinner at seven last night.",
+   "answers": [
+    "was having",
+    "are having",
+    "were having",
+    "have"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "She trained every day and ___ her goal.",
+   "answers": [
+    "avoided",
+    "convinced",
+    "increased",
+    "achieved"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "He was sleeping ___ the phone rang.",
+   "answers": [
+    "while was",
+    "although",
+    "since",
+    "when"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "___ it was cold, we went swimming.",
+   "answers": [
+    "Although",
+    "So",
+    "While was",
+    "Because"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 9 · 3A · In Ten Years · TS61",
+ "questions": [
+  {
+   "q": "Cars, trucks, and buses are ___.",
+   "answers": [
+    "buildings",
+    "pedestrians",
+    "sidewalks",
+    "vehicles"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "___ the city build more parks?",
+   "answers": [
+    "Is",
+    "Does will",
+    "Are",
+    "Will"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "It was so ___ that we couldn’t find a seat.",
+   "answers": [
+    "cheap",
+    "crowded",
+    "empty",
+    "quiet"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "In 2040, people ___ smaller cars.",
+   "answers": [
+    "will drives",
+    "driving",
+    "will drive",
+    "will to drive"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Don’t worry. I ___ forget your birthday.",
+   "answers": [
+    "don’t will",
+    "won’t",
+    "not will",
+    "wasn’t"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "The new train ___ fast and quiet.",
+   "answers": [
+    "will be",
+    "will is",
+    "will",
+    "be"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "A person who walks on the street is a ___.",
+   "answers": [
+    "pedestrian",
+    "neighborhood",
+    "vehicle",
+    "population"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which one means “I think yes, but I’m not 100% sure”?",
+   "answers": [
+    "It is raining.",
+    "It will rain.",
+    "It will probably rain.",
+    "It won’t rain."
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  }
+ ]
+}

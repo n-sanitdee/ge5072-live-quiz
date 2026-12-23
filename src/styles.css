@@ -1,4 +1,4 @@
-/* GE5072 Live Quiz — one stylesheet for the phone and projector screens. */
+/* Hakoot — one stylesheet for the phone and projector screens. */
 :root {
   --bg: #10234a;
   --bg2: #1d3f7c;
@@ -80,6 +80,22 @@ input {
 }
 .brand.small {
   font-size: 1rem;
+}
+.brand-course {
+  margin-left: 0.55em;
+  padding: 0.12em 0.6em;
+  border-radius: 999px;
+  background: var(--gold);
+  color: #1b1300;
+  font-size: 0.72em;
+  vertical-align: 0.12em;
+  white-space: nowrap;
+}
+.join-set {
+  max-width: 420px;
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.35;
 }
 
 /* bilingual labels: English on top, Thai underneath */
@@ -533,6 +549,163 @@ input {
   margin: 0 0 12px;
   font-size: 1.15rem;
 }
+/* one collapsible folder per course */
+.folder {
+  margin-bottom: 12px;
+  border: 2px solid #cfd8e8;
+  border-radius: 12px;
+  background: #f7f9fd;
+}
+.folder > summary {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 12px 14px;
+  cursor: pointer;
+  font-size: 1.08rem;
+  list-style: none;
+}
+.folder > summary::-webkit-details-marker {
+  display: none;
+}
+.folder > summary::before {
+  content: '▸';
+  width: 0.8em;
+  font-size: 1.4em;
+  line-height: 0.8;
+  color: var(--blue);
+}
+.folder[open] > summary::before {
+  content: '▾';
+}
+.folder > summary small {
+  color: var(--card-muted);
+}
+.folder-body {
+  padding: 0 12px 12px;
+}
+.folder .set-list {
+  margin-bottom: 0;
+}
+.folder .set-item {
+  background: #fff;
+}
+.folder .set-item.on {
+  background: #eef4ff;
+}
+
+/* GE5071: "Wk 2 · 1A" + a button per section; the bar has the unit colour of the slides */
+.games {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.game {
+  --unit: #44546a;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  padding: 6px 8px 6px 12px;
+  border-left: 6px solid var(--unit);
+  border-radius: 8px;
+  background: #fff;
+}
+.game.new-week:not(:first-child) {
+  margin-top: 6px;
+}
+.game.unit-1 { --unit: #1b8040; }
+.game.unit-2 { --unit: #2475d0; }
+.game.unit-3 { --unit: #cb5113; }
+.game.unit-4 { --unit: #8a4fd0; }
+.game.unit-5 { --unit: #008873; }
+.game-name {
+  flex: 1 1 230px;
+  min-width: 0;
+  line-height: 1.25;
+}
+.game-name b {
+  display: block;
+  color: var(--unit);
+  font-size: 1.1rem;
+}
+.game-name small {
+  margin-left: 8px;
+  color: var(--card-muted);
+  white-space: nowrap;
+}
+.game-sections {
+  display: grid;
+  grid-template-columns: repeat(4, 76px);
+  gap: 6px;
+}
+.sec {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 3px 2px;
+  border: 2px solid #b9c5da;
+  border-radius: 9px;
+  background: #fff;
+  color: var(--card-ink);
+  font-weight: 800;
+  line-height: 1.15;
+}
+.sec small {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--card-muted);
+}
+button.sec {
+  cursor: pointer;
+}
+button.sec:hover {
+  border-color: var(--blue);
+}
+.sec.on {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: #fff;
+}
+.sec.on small {
+  color: #fff;
+}
+.sec.off {
+  border: 2px dashed #dde3ee;
+  background: none;
+  color: #6b7488;
+  font-weight: 600;
+}
+.settings-card {
+  position: sticky;
+  top: 16px;
+}
+@media (max-width: 900px) {
+  .settings-card {
+    position: static;
+  }
+}
+.picked {
+  margin: 10px 0;
+  padding: 10px 12px;
+  border: 2px dashed #cfd6e4;
+  border-radius: 10px;
+  color: var(--card-muted);
+}
+.picked.on {
+  border: 2px solid var(--blue);
+  background: #eef4ff;
+  color: var(--card-ink);
+}
+.picked small {
+  display: block;
+  color: var(--card-muted);
+}
+.picked b {
+  font-size: 1.1rem;
+}
 .set-list {
   display: flex;
   flex-direction: column;
@@ -720,7 +893,11 @@ input {
   height: min(30vh, 18em);
   display: block;
 }
+.h-bar .brand.small {
+  font-size: 1.2em;
+}
 .lobby-title {
+  font-size: 1.35em;
   display: flex;
   align-items: center;
   gap: 0.6em;
@@ -981,7 +1158,14 @@ input {
   min-height: 0;
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-  gap: 1.5em;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 0.8em 1.5em;
+}
+.podium-title {
+  grid-column: 1 / -1;
+  margin: 0;
+  text-align: center;
+  font-size: 1.5em;
 }
 .pods {
   display: flex;

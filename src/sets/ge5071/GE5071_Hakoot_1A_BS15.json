@@ -1,0 +1,110 @@
+{
+ "course": "GE5071",
+ "title": "Wk 2 · 1A · Every Day or Right Now? · BS15",
+ "questions": [
+  {
+   "q": "Shh! The baby ___.",
+   "answers": [
+    "is sleeping",
+    "sleep",
+    "sleeps",
+    "sleeping"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Tofu, eggs, and rice: these are the ___ for my fried rice.",
+   "answers": [
+    "farmers",
+    "crops",
+    "ingredients",
+    "meals"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "My sister ___ coffee. She only drinks tea.",
+   "answers": [
+    "doesn’t drinks",
+    "doesn’t drink",
+    "don’t drink",
+    "isn’t drinking"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which tense indicator goes with “I’m cooking”?",
+   "answers": [
+    "usually",
+    "on Mondays",
+    "every day",
+    "right now"
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "___ your parents eat spicy food?",
+   "answers": [
+    "Is",
+    "Are",
+    "Do",
+    "Does"
+   ],
+   "correct": [
+    3
+   ],
+   "time": 20
+  },
+  {
+   "q": "Som ___ at the market every Saturday.",
+   "answers": [
+    "works",
+    "working",
+    "is working",
+    "work"
+   ],
+   "correct": [
+    1
+   ],
+   "time": 20
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answers": [
+    "They’re wait for the bus now.",
+    "They are waits for the bus now.",
+    "They waiting for the bus now.",
+    "They’re waiting for the bus now."
+   ],
+   "correct": [
+    4
+   ],
+   "time": 20
+  },
+  {
+   "q": "We can’t buy durians here in January. They aren’t ___.",
+   "answers": [
+    "healthy",
+    "available",
+    "simple",
+    "special"
+   ],
+   "correct": [
+    2
+   ],
+   "time": 20
+  }
+ ]
+}
